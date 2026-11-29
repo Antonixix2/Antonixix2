@@ -43,4 +43,5 @@ Estudiante de **2º de Desarrollo de Aplicaciones Web (DAW)**. Me gusta hacer vi
 - [Spring Boot + Docker](https://github.com/Antonixix2/despliegue-ut03-springboot): "Hola mundo" en Java 25 empaquetado con un Dockerfile multi-etapa.
 - [Web estática](https://github.com/Antonixix2/despliegue-ut03-estatica): desplegada en Vercel y Netlify.
 - [Nginx en Koyeb](https://github.com/Antonixix2/despliegue-ut03-koyeb): servidor web en un contenedor Docker.
+- [Spring Boot + Nginx con Docker Compose](https://github.com/Antonixix2/despliegue-ut03-compose): Nginx como proxy inverso delante de una app de Spring Boot.
 - [GitHub Pages + Jekyll](https://github.com/Antonixix2/despliegue-ut03-pages): sitio que resume todos los despliegues.
